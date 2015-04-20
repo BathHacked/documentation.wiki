@@ -2,8 +2,8 @@ This page provides documentation for the Bath car park occupancy available in th
 
 There are several datasets:
 
-* [BANES Live Car Park Occupancy](https://data.bathhacked.org/Transport/BANES-Live-Car-Park-Occupancy/u3w2-9yme)
-* [BANES Historic Car Park Occupancy](https://data.bathhacked.org/Government-and-Society/BANES-Historic-Car-Park-Occupancy/x29s-cczc)
+* [BANES Live Car Park Occupancy](https://data.bathhacked.org/Transport/BANES-Live-Car-Park-Occupancy/u3w2-9yme) -- this dataset always contains the current occupancy for all car parks we are monitoring
+* [BANES Historic Car Park Occupancy](https://data.bathhacked.org/Government-and-Society/BANES-Historic-Car-Park-Occupancy/x29s-cczc) -- this dataset is regularly updated to add new sensor readings. It contains a complete archive of readings dating from October 2014.
 
 There is also [a KML file recording the car park locations](https://data.bathhacked.org/Transport/Car-Park-Locations/cwst-idse).
 
